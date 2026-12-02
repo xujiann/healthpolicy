@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "reviewed",
-  "updatedAt": "2026-12-02T02:17:57.376Z",
+  "updatedAt": "2026-12-02T14:35:23.131Z",
   "items": [
     {
       "policy": {
@@ -17419,6 +17419,12 @@
           "summarySource": "official-page",
           "contentUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2113448759381102592.html",
           "verifiedAt": "2026-12-02T02:17:58.894Z"
+        },
+        "classification": {
+          "rule": "官方来源：规划财务与法规司",
+          "topic": "cdc_planning",
+          "secondary": "司局统筹",
+          "evaluatedAt": "2026-12-02T14:35:23.131Z"
         }
       }
     },
@@ -17479,6 +17485,12 @@
           "summarySource": "official-page",
           "contentUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2123259423507255296.html",
           "verifiedAt": "2026-12-02T02:17:59.562Z"
+        },
+        "classification": {
+          "rule": "官方来源：综合监督一司",
+          "topic": "cdc_supervision_1",
+          "secondary": "司局统筹",
+          "evaluatedAt": "2026-12-02T14:35:23.131Z"
         }
       }
     },
@@ -17539,6 +17551,12 @@
           "summarySource": "official-page",
           "contentUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2123258253665538048.html",
           "verifiedAt": "2026-12-02T02:17:59.729Z"
+        },
+        "classification": {
+          "rule": "官方来源：综合监督一司",
+          "topic": "cdc_supervision_1",
+          "secondary": "司局统筹",
+          "evaluatedAt": "2026-12-02T14:35:23.131Z"
         }
       }
     }
