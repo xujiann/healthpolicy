@@ -21,6 +21,7 @@ const topics = [
   { id: "cdc_emergency", name: "疾控局-应急处置司", color: "#a94e4e", children: ["应急综合处", "应急处置处", "队伍装备处", "演练评估处"] },
   { id: "cdc_immunization", name: "疾控局-卫生与免疫规划司", color: "#8f7a35", children: ["免疫规划处", "健康危害因素处", "学校卫生处", "环境卫生处"] },
   { id: "cdc_prevention", name: "疾控局-传染病防控司", color: "#9b594f", children: ["司局统筹"] },
+  { id: "cdc_supervision_1", name: "疾控局-综合监督一司", color: "#8b7055", children: ["司局统筹"] },
   { id: "cdc_supervision_2", name: "疾控局-综合监督二司", color: "#986b50", children: ["司局统筹"] },
   { id: "cdc_planning", name: "疾控局-规划财务与法规司", color: "#667793", children: ["司局统筹"] },
   { id: "tcm_admin", name: "中医药局-医政管理", color: "#84624a", children: ["中医医院管理处", "中药管理处", "中医药服务处", "传承创新处"] },

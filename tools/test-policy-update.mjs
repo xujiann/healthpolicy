@@ -122,6 +122,9 @@ assert.equal(ndcpaSource.accepts(new URL("https://www.ndcpa.gov.cn/jbkzzx/c10007
 assert.deepEqual(classifyTrustedPolicy({ sourceId: "ndcpa", sourceDepartment: "综合监督二司", title: "关于印发卫生健康监督规范化建设指导意见的通知" }), {
   topic: "cdc_supervision_2", secondary: "司局统筹", rule: "官方来源：综合监督二司"
 });
+assert.deepEqual(classifyTrustedPolicy({ sourceId: "ndcpa", sourceDepartment: "综合监督一司", title: "国家疾控局关于印发消毒产品命名指南的通知" }), {
+  topic: "cdc_supervision_1", secondary: "司局统筹", rule: "官方来源：综合监督一司"
+});
 const ndcpaNotice = createCandidateItem({
   year: 2026,
   date: "2026-09-21",
@@ -145,6 +148,46 @@ const ndcpaEvidence = {
 };
 assert.equal(evaluateCandidateForAutoPublication(ndcpaNotice, ndcpaEvidence).eligible, true);
 assert.equal(evaluateCandidateForAutoPublication(ndcpaNotice, { ...ndcpaEvidence, sourceDepartment: "传染病防控司" }).eligible, false);
+const disinfectionNoticeUrl = "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2123258253665538048.html";
+const disinfectionNotice = createCandidateItem({
+  ...ndcpaNotice.policy,
+  date: "2026-11-20",
+  title: "《国家疾控局关于印发《消毒产品命名指南》的通知》",
+  url: disinfectionNoticeUrl,
+  documentNo: "国疾控监督一发〔2026〕28号"
+}, { sourceId: "ndcpa", sourceUrl: disinfectionNoticeUrl, collectedAt: "2026-12-02T02:00:00.000Z" });
+const disinfectionEvidence = {
+  ...ndcpaEvidence,
+  pageTitle: "国家疾控局关于印发《消毒产品命名指南》的通知",
+  publishDate: "2026-11-20",
+  documentNo: "国疾控监督一发〔2026〕28号",
+  sourceDepartment: "综合监督一司",
+  resolvedUrl: disinfectionNoticeUrl
+};
+assert.equal(evaluateCandidateForAutoPublication(disinfectionNotice, disinfectionEvidence).eligible, true);
+const genericDisinfectionNotice = {
+  ...disinfectionNotice,
+  policy: { ...disinfectionNotice.policy, documentNo: "国疾控通〔2026〕1号" }
+};
+const genericDisinfectionEvidence = { ...disinfectionEvidence, documentNo: "国疾控通〔2026〕1号" };
+assert.ok(evaluateCandidateForAutoPublication(genericDisinfectionNotice, genericDisinfectionEvidence).errors.includes("文号与官方发布司局不一致"));
+const standardsPlanUrl = "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2113448759381102592.html";
+const standardsPlan = createCandidateItem({
+  ...ndcpaNotice.policy,
+  date: "2026-10-23",
+  title: "《国家疾控局综合司关于印发2026年度疾病预防控制标准项目计划的通知》",
+  url: standardsPlanUrl,
+  documentNo: "国疾控综法规函〔2026〕250号"
+}, { sourceId: "ndcpa", sourceUrl: standardsPlanUrl, collectedAt: "2026-12-02T02:00:00.000Z" });
+const standardsPlanEvidence = {
+  ...ndcpaEvidence,
+  pageTitle: "国家疾控局综合司关于印发2026年度疾病预防控制标准项目计划的通知",
+  publishDate: "2026-10-23",
+  documentNo: "国疾控综法规函〔2026〕250号",
+  sourceDepartment: "规划财务与法规司",
+  resolvedUrl: standardsPlanUrl
+};
+assert.equal(evaluateCandidateForAutoPublication(standardsPlan, standardsPlanEvidence).eligible, true);
 
 assert.deepEqual(splitAgencies("国家医疗保障局,财政部、国家卫生健康委员会"), ["国家医疗保障局", "财政部", "国家卫生健康委员会"]);
 assert.equal(classifyDocumentType({ title: "《行政执法公示制度实施办法》" }), "正式政策");

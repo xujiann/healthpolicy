@@ -10,13 +10,15 @@ const sourceAgencies = {
 
 const ndcpaDepartments = new Map([
   ["传染病防控司", { topic: "cdc_prevention", secondary: "司局统筹", rule: "官方来源：传染病防控司" }],
+  ["综合监督一司", { topic: "cdc_supervision_1", secondary: "司局统筹", rule: "官方来源：综合监督一司" }],
   ["综合监督二司", { topic: "cdc_supervision_2", secondary: "司局统筹", rule: "官方来源：综合监督二司" }],
   ["规划财务与法规司", { topic: "cdc_planning", secondary: "司局统筹", rule: "官方来源：规划财务与法规司" }]
 ]);
 const ndcpaDepartmentDocumentNoPrefixes = new Map([
   ["传染病防控司", /^国疾控(?:综)?传防/],
+  ["综合监督一司", /^国疾控(?:综)?监督一/],
   ["综合监督二司", /^国疾控(?:综)?监督二/],
-  ["规划财务与法规司", /^国疾控规财/]
+  ["规划财务与法规司", /^国疾控(?:规财|综法规)/]
 ]);
 
 const classificationRules = [
