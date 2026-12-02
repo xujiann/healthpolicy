@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:14:59.529Z",
+  "generatedAt": "2026-12-02T02:17:57.376Z",
   "mode": "unattended-high-confidence",
   "summary": {
     "queuedBefore": 12,
     "evaluated": 12,
-    "published": 0,
+    "published": 3,
     "reclassified": 0,
     "classificationRefreshed": 0,
-    "quarantined": 12,
+    "quarantined": 9,
     "deferred": 0,
-    "remaining": 12
+    "remaining": 9
   },
   "items": [
     {
@@ -76,12 +76,12 @@
     {
       "id": "candidate-c94292dbdd41856a",
       "title": "《国家疾控局综合司关于印发2026年度疾病预防控制标准项目计划的通知》",
-      "status": "quarantined",
+      "status": "published",
       "sourceId": "ndcpa",
       "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2113448759381102592.html",
-      "reasons": [
-        "文号与官方发布司局不一致"
-      ]
+      "topic": "cdc_planning",
+      "secondary": "司局统筹",
+      "verifiedAt": "2026-12-02T02:17:58.894Z"
     },
     {
       "id": "candidate-c3910072df5280d5",
@@ -121,22 +121,22 @@
     {
       "id": "candidate-17b0de48fa282c6c",
       "title": "《国家疾控局关于印发《消毒剂、消毒器械和抗（抑）菌剂备案管理办法》的通知》",
-      "status": "quarantined",
+      "status": "published",
       "sourceId": "ndcpa",
       "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2123259423507255296.html",
-      "reasons": [
-        "未命中可信归口规则"
-      ]
+      "topic": "cdc_supervision_1",
+      "secondary": "司局统筹",
+      "verifiedAt": "2026-12-02T02:17:59.562Z"
     },
     {
       "id": "candidate-b939a0a113621d83",
       "title": "《国家疾控局关于印发《消毒产品命名指南》的通知》",
-      "status": "quarantined",
+      "status": "published",
       "sourceId": "ndcpa",
       "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2123258253665538048.html",
-      "reasons": [
-        "未命中可信归口规则"
-      ]
+      "topic": "cdc_supervision_1",
+      "secondary": "司局统筹",
+      "verifiedAt": "2026-12-02T02:17:59.729Z"
     },
     {
       "id": "candidate-1e5e6f075d5f995a",
@@ -145,7 +145,7 @@
       "sourceId": "ndcpa",
       "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2123257127150981120.html",
       "reasons": [
-        "未命中可信归口规则"
+        "文号与官方发布司局不一致"
       ]
     }
   ]
