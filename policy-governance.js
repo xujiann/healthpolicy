@@ -1,6 +1,6 @@
 // 由 tools/build-policy-artifacts.mjs 生成，请勿直接编辑。
 const policyGovernance = {
-  "generatedAt": "2026-12-02T14:35:26.001Z",
+  "generatedAt": "2026-12-03T19:01:54.139Z",
   "dataThrough": "2026-11-23",
   "lastReviewedAt": "2026-12-02T02:17:57.376Z",
   "counts": {
@@ -30,7 +30,7 @@ const policyGovernance = {
   },
   "p3": {
     "collection": {
-      "generatedAt": "2026-12-02T14:34:45.435Z",
+      "generatedAt": "2026-12-03T19:01:21.057Z",
       "status": "no_new_policy",
       "attempted": 44,
       "succeeded": 6,
@@ -47,19 +47,19 @@ const policyGovernance = {
       "approvalRate": 100
     },
     "autoPublication": {
-      "generatedAt": "2026-12-02T14:35:23.131Z",
+      "generatedAt": "2026-12-03T19:01:51.595Z",
       "mode": "unattended-high-confidence",
       "queuedBefore": 9,
       "evaluated": 9,
       "published": 0,
       "reclassified": 0,
-      "classificationRefreshed": 3,
+      "classificationRefreshed": 0,
       "quarantined": 9,
       "deferred": 0,
       "remaining": 9
     },
     "linkHealth": {
-      "generatedAt": "2026-12-02T14:35:26.001Z",
+      "generatedAt": "2026-12-03T19:01:54.139Z",
       "overallStatus": "degraded",
       "total": 369,
       "checked": 369,
@@ -76,7 +76,7 @@ const policyGovernance = {
   },
   "sourceHealth": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-02T14:34:45.435Z",
+    "generatedAt": "2026-12-03T19:01:21.057Z",
     "overallStatus": "healthy",
     "sources": [
       {
@@ -85,7 +85,7 @@ const policyGovernance = {
         "homepage": "https://www.nhsa.gov.cn/",
         "policyList": "https://www.nhsa.gov.cn/col/col104/index.html",
         "status": "healthy",
-        "checkedAt": "2026-12-02T14:34:45.435Z",
+        "checkedAt": "2026-12-03T19:01:21.057Z",
         "requests": {
           "attempted": 1,
           "succeeded": 1,
@@ -102,7 +102,7 @@ const policyGovernance = {
         "homepage": "https://www.ndcpa.gov.cn/",
         "policyList": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/list.html",
         "status": "healthy",
-        "checkedAt": "2026-12-02T14:34:45.435Z",
+        "checkedAt": "2026-12-03T19:01:21.057Z",
         "requests": {
           "attempted": 1,
           "succeeded": 1,
