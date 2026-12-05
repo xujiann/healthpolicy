@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:05:44.371Z",
+  "generatedAt": "2026-12-05T23:24:52.115Z",
   "manualReview": {
     "reviewedAt": "2026-08-25",
     "status": "completed",
@@ -133,7 +133,7 @@
         },
         {
           "url": "https://www.nhc.gov.cn/yzygj/s3593g/new_list.shtml",
-          "error": "fetch failed"
+          "error": "412 Precondition Failed"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
