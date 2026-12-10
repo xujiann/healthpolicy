@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "candidates",
-  "updatedAt": "2026-12-09T02:52:43.243Z",
+  "updatedAt": "2026-12-10T07:04:21.475Z",
   "items": [
     {
       "policy": {
@@ -46,7 +46,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "活动或征集类通知不自动发布"
@@ -97,7 +97,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "活动或征集类通知不自动发布",
@@ -151,7 +151,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "疾控局政策文号与来源不一致",
@@ -204,7 +204,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "活动或征集类通知不自动发布",
@@ -258,7 +258,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "发文机关与官方来源不一致",
@@ -311,7 +311,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "疾控局政策文号与来源不一致",
@@ -364,7 +364,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "仅允许正式政策自动发布",
@@ -416,7 +416,7 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
             "疾控局政策文号与来源不一致",
@@ -469,9 +469,62 @@
       "review": {
         "status": "pending",
         "automation": {
-          "evaluatedAt": "2026-12-09T02:52:43.243Z",
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
           "eligible": false,
           "reasons": [
+            "文号与官方发布司局不一致"
+          ]
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-12-09",
+        "topic": "cdc_monitoring",
+        "secondary": "传染病监测处",
+        "title": "《关于印发综合医院中西医协同能力提升行动方案（2026—2030年）的通知》",
+        "agency": "国家卫生健康委员会",
+        "level": "通知",
+        "summary": "国卫医政发〔2026〕16号 各省、自治区、直辖市及新疆生产建设兵团卫生健康委、中医药局、疾控局： 为深入贯彻习近平总书记关于健康中国建设和中医药工作的重要论述，认真落实党的二十大和二十届历次全会精神，加快推动中西医协同发展，健全完善中医药服务体系，保障人民群众健康权益，国家卫生健康委、国家中医药局、国家疾控局决定联合在全国开展为期五年的综合医院中西医协同能力提升行动。",
+        "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2130469468741472256.html",
+        "keywords": "官方来源：国家疾病预防控制局 ",
+        "documentNo": "国卫医政发〔2026〕16号",
+        "reviewStatus": "待人工审核",
+        "id": "candidate-c79608b52bd1e847",
+        "assignment": "人工归口候选",
+        "agencies": [
+          "国家卫生健康委员会"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "待核验",
+          "effectiveDate": null,
+          "expiryDate": null,
+          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+          "verification": "pending"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-10T07:03:49.192Z",
+          "status": "machine_extracted"
+        }
+      },
+      "collection": {
+        "batchId": "policy-scan-2026-12-10",
+        "sourceId": "ndcpa",
+        "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2130469468741472256.html",
+        "collectedAt": "2026-12-10T07:03:49.192Z"
+      },
+      "review": {
+        "status": "pending",
+        "automation": {
+          "evaluatedAt": "2026-12-10T07:04:21.475Z",
+          "eligible": false,
+          "reasons": [
+            "发文机关与官方来源不一致",
+            "疾控局政策文号与来源不一致",
             "文号与官方发布司局不一致"
           ]
         }

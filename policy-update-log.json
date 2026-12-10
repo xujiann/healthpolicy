@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:52:01.205Z",
+  "generatedAt": "2026-12-10T07:03:49.192Z",
   "manualReview": {
     "reviewedAt": "2026-08-25",
     "status": "completed",
@@ -61,13 +61,13 @@
         "failed": 0
       },
       "candidates": 8,
-      "added": 0,
+      "added": 1,
       "skippedExisting": 6,
       "skippedRejected": 0,
-      "skippedDuplicate": 2,
+      "skippedDuplicate": 1,
       "skippedNonPolicy": 0,
       "duplicateReasons": {
-        "id": 2
+        "id": 1
       },
       "errors": []
     },
@@ -133,7 +133,7 @@
         },
         {
           "url": "https://www.nhc.gov.cn/yzygj/s3593g/new_list.shtml",
-          "error": "fetch failed"
+          "error": "412 Precondition Failed"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
@@ -203,7 +203,7 @@
         },
         {
           "url": "https://www.nhc.gov.cn/yzygj/s3593g/new_list.shtml",
-          "error": "404 Not Found"
+          "error": "412 Precondition Failed"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
@@ -273,7 +273,7 @@
         },
         {
           "url": "https://www.nhc.gov.cn/jws/s7874/new_list.shtml",
-          "error": "404 Not Found"
+          "error": "412 Precondition Failed"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
@@ -581,7 +581,7 @@
         },
         {
           "url": "https://www.nhc.gov.cn/sps/s7891/new_list.shtml",
-          "error": "404 Not Found"
+          "error": "412 Precondition Failed"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
@@ -651,7 +651,7 @@
         },
         {
           "url": "https://www.nhc.gov.cn/rkjcyjtfzs/s7785/new_list.shtml",
-          "error": "404 Not Found"
+          "error": "412 Precondition Failed"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
@@ -664,9 +664,9 @@
     "attempted": 44,
     "succeeded": 6,
     "failed": 38,
-    "candidates": 0,
-    "pendingCandidates": 9,
+    "candidates": 1,
+    "pendingCandidates": 10,
     "deadlineReached": false
   },
-  "status": "no_new_policy"
+  "status": "completed_with_candidates"
 }
