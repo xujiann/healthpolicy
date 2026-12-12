@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T08:38:59.364Z",
+  "generatedAt": "2026-12-12T08:56:22.279Z",
   "mode": "unattended-high-confidence",
   "summary": {
-    "queuedBefore": 10,
-    "evaluated": 10,
+    "queuedBefore": 11,
+    "evaluated": 11,
     "published": 0,
     "reclassified": 0,
     "classificationRefreshed": 0,
-    "quarantined": 10,
+    "quarantined": 11,
     "deferred": 0,
-    "remaining": 10
+    "remaining": 11
   },
   "items": [
     {
@@ -127,6 +127,16 @@
       "reasons": [
         "发文机关与官方来源不一致",
         "疾控局政策文号与来源不一致",
+        "文号与官方发布司局不一致"
+      ]
+    },
+    {
+      "id": "candidate-e73af318a1b2ce97",
+      "title": "《国家疾控局关于发布《环境健康风险评估管理规范》等13项疾病预防控制行业标准的通告》",
+      "status": "quarantined",
+      "sourceId": "ndcpa",
+      "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2131306898709188608.html",
+      "reasons": [
         "文号与官方发布司局不一致"
       ]
     }
