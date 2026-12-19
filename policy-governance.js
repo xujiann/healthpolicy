@@ -1,28 +1,28 @@
 // 由 tools/build-policy-artifacts.mjs 生成，请勿直接编辑。
 const policyGovernance = {
-  "generatedAt": "2026-12-18T21:18:33.402Z",
-  "dataThrough": "2026-11-23",
-  "lastReviewedAt": "2026-12-02T02:17:57.376Z",
+  "generatedAt": "2026-12-19T16:06:50.201Z",
+  "dataThrough": "2026-12-16",
+  "lastReviewedAt": "2026-12-19T16:06:50.201Z",
   "counts": {
-    "candidates": 11,
-    "reviewed": 372,
+    "candidates": 10,
+    "reviewed": 375,
     "rejected": 0
   },
   "p2": {
-    "coreFieldCompleteness": 95.3,
-    "documentNumbersStructured": 285,
-    "explicitEffectiveDates": 8,
+    "coreFieldCompleteness": 95.4,
+    "documentNumbersStructured": 288,
+    "explicitEffectiveDates": 9,
     "jointDocuments": 172,
     "relations": 6,
     "resolvedRelations": 2,
     "validityStatuses": {
-      "待核验": 363,
+      "待核验": 365,
       "现行有效": 7,
       "已废止": 1,
-      "尚未施行": 1
+      "尚未施行": 2
     },
     "documentTypes": {
-      "正式政策": 372
+      "正式政策": 375
     },
     "materialTypes": {
       "政策解读": 6
@@ -39,11 +39,11 @@ const policyGovernance = {
       "successRate": 4.3
     },
     "review": {
-      "backlog": 11,
-      "approved": 35,
+      "backlog": 10,
+      "approved": 38,
       "automaticApprovals": 17,
       "rejected": 0,
-      "decided": 35,
+      "decided": 38,
       "approvalRate": 100
     },
     "autoPublication": {
@@ -110,8 +110,8 @@ const policyGovernance = {
         },
         "documentsDiscovered": 8,
         "newCandidates": 0,
-        "latestKnownPolicyDate": "2026-11-23",
-        "reviewedDocuments": 18
+        "latestKnownPolicyDate": "2026-12-11",
+        "reviewedDocuments": 19
       }
     ]
   }

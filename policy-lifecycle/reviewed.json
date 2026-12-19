@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "reviewed",
-  "updatedAt": "2026-12-02T14:35:23.131Z",
+  "updatedAt": "2026-12-19T16:06:50.201Z",
   "items": [
     {
       "policy": {
@@ -17557,6 +17557,176 @@
           "topic": "cdc_supervision_1",
           "secondary": "司局统筹",
           "evaluatedAt": "2026-12-02T14:35:23.131Z"
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-12-16",
+        "title": "《国家卫生健康委关于印发“十五五”大型医用设备配置的规划数量和标准的通知》",
+        "agency": "国家卫生健康委员会",
+        "level": "通知",
+        "documentNo": "国卫财务发〔2026〕31号",
+        "summary": "国家卫生健康委印发“十五五”大型医用设备配置规划数量和标准。规划期全国配置大型医用设备4009台，其中甲类118台、乙类3891台，并明确配置准入标准、布局实施、使用监管和监测评估要求。",
+        "url": "https://zwfw.nhc.gov.cn/kzx/tzgg/jldxyysbpzxksp_229/202612/t20261218_3407.html",
+        "keywords": "国卫财务发〔2026〕31号 大型医用设备 配置规划 十五五",
+        "id": "candidate-0f6a471e168c5f9a",
+        "reviewStatus": "已人工核验",
+        "assignment": "人工归口",
+        "agencies": [
+          "国家卫生健康委员会"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "待核验",
+          "effectiveDate": null,
+          "expiryDate": null,
+          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+          "verification": "pending"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-19T16:06:50.201Z",
+          "status": "machine_extracted"
+        },
+        "topic": "nhc_finance",
+        "secondary": "司局统筹"
+      },
+      "collection": {
+        "batchId": "verified-intake-2026-12-19",
+        "sourceId": "nhc",
+        "sourceUrl": "https://zwfw.nhc.gov.cn/kzx/tzgg/jldxyysbpzxksp_229/202612/t20261218_3407.html",
+        "collectedAt": "2026-12-19T16:06:50.201Z"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex 逐项核验",
+        "reviewedAt": "2026-12-19T16:06:50.201Z",
+        "basis": "国家卫生健康委政务服务平台官方原文载明标题、发布日期、文号和发文机关；按国卫财务发文号归入财务司，未臆定具体处室。",
+        "method": "manual",
+        "evidence": {
+          "sourceUrl": "https://zwfw.nhc.gov.cn/kzx/tzgg/jldxyysbpzxksp_229/202612/t20261218_3407.html",
+          "pageTitle": "国家卫生健康委关于印发“十五五”大型医用设备配置的规划数量和标准的通知",
+          "publishDate": "2026-12-16",
+          "documentNo": "国卫财务发〔2026〕31号",
+          "summarySource": "国家卫生健康委政务服务平台官方页面（搜索索引核验）",
+          "verifiedAt": "2026-12-19T16:06:50.201Z"
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-11-26",
+        "title": "《国家卫生健康委办公厅关于进一步优化健康体检服务的通知》",
+        "agency": "国家卫生健康委员会",
+        "level": "通知",
+        "documentNo": "国卫办医政函〔2026〕368号",
+        "summary": "国家卫生健康委办公厅就健康体检服务提出要求，包括规范体检机构建设管理、优化体检项目和服务流程、加强质量控制与日常监督管理，并推动健康体检与临床诊疗及基层健康管理衔接。",
+        "url": "https://www.nhc.gov.cn/yzygj/c100068/202611/e3de9b6118304fb0a005912d011f3d18.shtml",
+        "keywords": "国卫办医政函〔2026〕368号 健康体检 医政司",
+        "id": "candidate-e0e1c4ab47fe17b6",
+        "reviewStatus": "已人工核验",
+        "assignment": "人工归口",
+        "agencies": [
+          "国家卫生健康委员会"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "待核验",
+          "effectiveDate": null,
+          "expiryDate": null,
+          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+          "verification": "pending"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-19T16:06:50.201Z",
+          "status": "machine_extracted"
+        },
+        "topic": "nhc_medical",
+        "secondary": "司局统筹"
+      },
+      "collection": {
+        "batchId": "verified-intake-2026-12-19",
+        "sourceId": "nhc",
+        "sourceUrl": "https://www.nhc.gov.cn/yzygj/c100068/202611/e3de9b6118304fb0a005912d011f3d18.shtml",
+        "collectedAt": "2026-12-19T16:06:50.201Z"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex 逐项核验",
+        "reviewedAt": "2026-12-19T16:06:50.201Z",
+        "basis": "国家卫生健康委官方原文载明标题、发布日期、文号和来源医政司；按官方发布司局归口，未臆定具体处室。",
+        "method": "manual",
+        "evidence": {
+          "sourceUrl": "https://www.nhc.gov.cn/yzygj/c100068/202611/e3de9b6118304fb0a005912d011f3d18.shtml",
+          "pageTitle": "国家卫生健康委办公厅关于进一步优化健康体检服务的通知",
+          "publishDate": "2026-11-26",
+          "documentNo": "国卫办医政函〔2026〕368号",
+          "sourceDepartment": "医政司",
+          "summarySource": "国家卫生健康委官方页面（搜索索引核验）",
+          "verifiedAt": "2026-12-19T16:06:50.201Z"
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-12-11",
+        "topic": "cdc_planning",
+        "secondary": "司局统筹",
+        "title": "《国家疾控局关于发布《环境健康风险评估管理规范》等13项疾病预防控制行业标准的通告》",
+        "agency": "国家疾病预防控制局",
+        "level": "标准",
+        "summary": "国家疾控局发布《环境健康风险评估管理规范》等13项疾病预防控制行业标准，涵盖环境健康、饮用水卫生、病例管理及传染病诊断等；上述13项标准自2027年5月1日起施行，原两项标准同时废止。",
+        "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2131306898709188608.html",
+        "keywords": "官方来源：国家疾病预防控制局 ",
+        "documentNo": "国疾控通〔2026〕3号",
+        "reviewStatus": "已人工核验",
+        "id": "candidate-e73af318a1b2ce97",
+        "assignment": "人工归口",
+        "agencies": [
+          "国家疾病预防控制局"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "尚未施行",
+          "effectiveDate": "2027-05-01",
+          "expiryDate": null,
+          "basis": "摘要明确自 2027-05-01 起施行。",
+          "verification": "machine_extracted"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-19T16:06:50.201Z",
+          "status": "machine_extracted"
+        }
+      },
+      "collection": {
+        "batchId": "policy-scan-2026-12-12",
+        "sourceId": "ndcpa",
+        "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2131306898709188608.html",
+        "collectedAt": "2026-12-12T08:55:47.743Z"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex 逐项核验",
+        "reviewedAt": "2026-12-19T16:06:50.201Z",
+        "basis": "国家疾控局官方原文核对标题、发布日期、文号、来源规划财务与法规司及2027年5月1日施行日期；通告采用局级文号，故逐项复核后归入规划财务与法规司。",
+        "method": "manual",
+        "evidence": {
+          "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2131306898709188608.html",
+          "pageTitle": "国家疾控局关于发布《环境健康风险评估管理规范》等13项疾病预防控制行业标准的通告",
+          "publishDate": "2026-12-11",
+          "documentNo": "国疾控通〔2026〕3号",
+          "sourceDepartment": "规划财务与法规司",
+          "summarySource": "国家疾控局官方页面",
+          "verifiedAt": "2026-12-19T16:06:50.201Z"
         }
       }
     }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "candidates",
-  "updatedAt": "2026-12-18T21:18:20.490Z",
+  "updatedAt": "2026-12-19T16:06:50.201Z",
   "items": [
     {
       "policy": {
@@ -525,57 +525,6 @@
           "reasons": [
             "发文机关与官方来源不一致",
             "疾控局政策文号与来源不一致",
-            "文号与官方发布司局不一致"
-          ]
-        }
-      }
-    },
-    {
-      "policy": {
-        "year": 2026,
-        "date": "2026-12-11",
-        "topic": "cdc_monitoring",
-        "secondary": "传染病监测处",
-        "title": "《国家疾控局关于发布《环境健康风险评估管理规范》等13项疾病预防控制行业标准的通告》",
-        "agency": "国家疾病预防控制局",
-        "level": "标准",
-        "summary": "国疾控通〔2026〕3号 现发布《环境健康风险评估管理规范》等13项疾病预防控制行业标准，编号和名称如下： 1.WS/T 10060-2026 环境健康风险评估管理规范 2.WS/T 10061-2026 农村集中式供水工程卫生学评价规范 3.WS 10062-2026 涉及饮用水卫生安全产品标签说明书通用要求 4.WS/T 10063-2026 环境病原微生物健康风险评估技术规范 5.WS/T 10064-2026 雷暴哮喘健康防护指南 6.WS/T 10065-2026 生活饮用水管道分质供水卫生规范 7.WS",
-        "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2131306898709188608.html",
-        "keywords": "官方来源：国家疾病预防控制局 ",
-        "documentNo": "国疾控通〔2026〕3号",
-        "reviewStatus": "待人工审核",
-        "id": "candidate-e73af318a1b2ce97",
-        "assignment": "人工归口候选",
-        "agencies": [
-          "国家疾病预防控制局"
-        ],
-        "documentType": "正式政策",
-        "validity": {
-          "status": "待核验",
-          "effectiveDate": null,
-          "expiryDate": null,
-          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
-          "verification": "pending"
-        },
-        "relations": [],
-        "structure": {
-          "schemaVersion": 2,
-          "enrichedAt": "2026-12-12T08:55:47.743Z",
-          "status": "machine_extracted"
-        }
-      },
-      "collection": {
-        "batchId": "policy-scan-2026-12-12",
-        "sourceId": "ndcpa",
-        "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2131306898709188608.html",
-        "collectedAt": "2026-12-12T08:55:47.743Z"
-      },
-      "review": {
-        "status": "pending",
-        "automation": {
-          "evaluatedAt": "2026-12-18T21:18:20.490Z",
-          "eligible": false,
-          "reasons": [
             "文号与官方发布司局不一致"
           ]
         }
