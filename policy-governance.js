@@ -1,28 +1,28 @@
 // 由 tools/build-policy-artifacts.mjs 生成，请勿直接编辑。
 const policyGovernance = {
-  "generatedAt": "2026-12-20T20:39:50.753Z",
-  "dataThrough": "2026-12-16",
-  "lastReviewedAt": "2026-12-19T16:06:50.201Z",
+  "generatedAt": "2026-12-21T23:46:22.853Z",
+  "dataThrough": "2026-12-21",
+  "lastReviewedAt": "2026-12-21T23:46:17.101Z",
   "counts": {
     "candidates": 10,
-    "reviewed": 375,
+    "reviewed": 376,
     "rejected": 0
   },
   "p2": {
     "coreFieldCompleteness": 95.4,
-    "documentNumbersStructured": 288,
+    "documentNumbersStructured": 289,
     "explicitEffectiveDates": 9,
     "jointDocuments": 172,
     "relations": 6,
     "resolvedRelations": 2,
     "validityStatuses": {
-      "待核验": 365,
+      "待核验": 366,
       "现行有效": 7,
       "已废止": 1,
       "尚未施行": 2
     },
     "documentTypes": {
-      "正式政策": 375
+      "正式政策": 376
     },
     "materialTypes": {
       "政策解读": 6
@@ -30,28 +30,28 @@ const policyGovernance = {
   },
   "p3": {
     "collection": {
-      "generatedAt": "2026-12-20T20:39:15.907Z",
-      "status": "no_new_policy",
+      "generatedAt": "2026-12-21T23:45:42.327Z",
+      "status": "completed_with_candidates",
       "attempted": 44,
       "succeeded": 6,
       "failed": 38,
-      "candidatesAdded": 0,
+      "candidatesAdded": 1,
       "successRate": 13.6
     },
     "review": {
       "backlog": 10,
-      "approved": 38,
-      "automaticApprovals": 17,
+      "approved": 39,
+      "automaticApprovals": 18,
       "rejected": 0,
-      "decided": 38,
+      "decided": 39,
       "approvalRate": 100
     },
     "autoPublication": {
-      "generatedAt": "2026-12-20T20:39:48.025Z",
+      "generatedAt": "2026-12-21T23:46:17.101Z",
       "mode": "unattended-high-confidence",
-      "queuedBefore": 10,
-      "evaluated": 10,
-      "published": 0,
+      "queuedBefore": 11,
+      "evaluated": 11,
+      "published": 1,
       "reclassified": 0,
       "classificationRefreshed": 0,
       "quarantined": 10,
@@ -59,9 +59,9 @@ const policyGovernance = {
       "remaining": 10
     },
     "linkHealth": {
-      "generatedAt": "2026-12-20T20:39:50.753Z",
+      "generatedAt": "2026-12-21T23:46:22.853Z",
       "overallStatus": "degraded",
-      "total": 372,
+      "total": 373,
       "checked": 372,
       "decisive": 372,
       "reachable": 369,
@@ -69,14 +69,14 @@ const policyGovernance = {
       "blocked": 3,
       "unavailable": 3,
       "inconclusive": 0,
-      "unchecked": 0,
-      "coverageRate": 100,
+      "unchecked": 1,
+      "coverageRate": 99.7,
       "availabilityRate": 99.2
     }
   },
   "sourceHealth": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-20T20:39:15.907Z",
+    "generatedAt": "2026-12-21T23:45:42.327Z",
     "overallStatus": "healthy",
     "sources": [
       {
@@ -85,16 +85,16 @@ const policyGovernance = {
         "homepage": "https://www.nhsa.gov.cn/",
         "policyList": "https://www.nhsa.gov.cn/col/col104/index.html",
         "status": "healthy",
-        "checkedAt": "2026-12-20T20:39:15.907Z",
+        "checkedAt": "2026-12-21T23:45:42.327Z",
         "requests": {
           "attempted": 1,
           "succeeded": 1,
           "failed": 0
         },
         "documentsDiscovered": 8,
-        "newCandidates": 0,
-        "latestKnownPolicyDate": "2026-11-14",
-        "reviewedDocuments": 17
+        "newCandidates": 1,
+        "latestKnownPolicyDate": "2026-12-21",
+        "reviewedDocuments": 18
       },
       {
         "id": "ndcpa",
@@ -102,7 +102,7 @@ const policyGovernance = {
         "homepage": "https://www.ndcpa.gov.cn/",
         "policyList": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/list.html",
         "status": "healthy",
-        "checkedAt": "2026-12-20T20:39:15.907Z",
+        "checkedAt": "2026-12-21T23:45:42.327Z",
         "requests": {
           "attempted": 1,
           "succeeded": 1,

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:39:48.025Z",
+  "generatedAt": "2026-12-21T23:46:17.101Z",
   "mode": "unattended-high-confidence",
   "summary": {
-    "queuedBefore": 10,
-    "evaluated": 10,
-    "published": 0,
+    "queuedBefore": 11,
+    "evaluated": 11,
+    "published": 1,
     "reclassified": 0,
     "classificationRefreshed": 0,
     "quarantined": 10,
@@ -129,6 +129,16 @@
         "疾控局政策文号与来源不一致",
         "文号与官方发布司局不一致"
       ]
+    },
+    {
+      "id": "candidate-1a660a576218a1aa",
+      "title": "《国家医疗保障局关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》",
+      "status": "published",
+      "sourceId": "nhsa",
+      "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_104_23718.html",
+      "topic": "nhsa_price",
+      "secondary": "药品耗材招采处",
+      "verifiedAt": "2026-12-21T23:46:22.805Z"
     }
   ]
 }

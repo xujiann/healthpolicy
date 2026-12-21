@@ -15504,5 +15504,47 @@ const policyReviewedDocuments = [
       "basis": "国家疾控局官方原文核对标题、发布日期、文号、来源规划财务与法规司及2027年5月1日施行日期；通告采用局级文号，故逐项复核后归入规划财务与法规司。",
       "status": "approved"
     }
+  },
+  {
+    "year": 2026,
+    "date": "2026-12-21",
+    "topic": "nhsa_price",
+    "secondary": "药品耗材招采处",
+    "title": "《国家医疗保障局关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》",
+    "agency": "国家医疗保障局",
+    "level": "通知",
+    "summary": "PK\u0003\u0004 \u0000\u0000\u0000\u0000\u0000�N�@\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0000\u0000\u0000docProps/PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000�N�@C� �@\u0001\u0000\u0000A\u0002\u0000\u0000\u0010\u0000\u0000\u0000docProps/app.xml���K\u00031\u0014�w����ަWD��R\u0004\u0015\u0017�Cu��wm�. ��h��u\u0012�\\\u001c\u0014\u0017q���A� sw�Wur{/���~\u001fa�E�G%8��NH�\u001f�\b�4�ҳ��M�z{$�(t*r�!!K�d̷���\u0019 \u000e\u0015�(Dh��9�\u001dQ��\u001c ��A�AɌ+\u0004��ͨ�2%����\u00024��`�Ka��SH{�+����\u0012�\u001b�\u001aY�����\u0006`�",
+    "url": "https://www.nhsa.gov.cn/art/2026/12/21/art_104_23718.html",
+    "keywords": "官方来源：国家医疗保障局 ",
+    "documentNo": "医保发〔2026〕32号",
+    "reviewStatus": "已自动核验",
+    "id": "candidate-1a660a576218a1aa",
+    "assignment": "规则归口",
+    "agencies": [
+      "国家医疗保障局"
+    ],
+    "documentType": "正式政策",
+    "validity": {
+      "status": "待核验",
+      "effectiveDate": null,
+      "expiryDate": null,
+      "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+      "verification": "pending"
+    },
+    "relations": [],
+    "structure": {
+      "schemaVersion": 2,
+      "enrichedAt": "2026-12-21T23:46:17.101Z",
+      "status": "machine_extracted"
+    },
+    "audit": {
+      "batchId": "policy-scan-2026-12-21",
+      "sourceId": "nhsa",
+      "collectedAt": "2026-12-21T23:45:42.327Z",
+      "reviewer": "GitHub Actions 自动发布器",
+      "reviewedAt": "2026-12-21T23:46:17.101Z",
+      "basis": "自动发布门禁：国家医疗保障局正式政策栏目；标题、发布日期、文号和发文机关与官方页面一致；归口命中“药品耗材招采”规则；摘要来自官方正文。",
+      "status": "approved"
+    }
   }
 ];
