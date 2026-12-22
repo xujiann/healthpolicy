@@ -1,18 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:46:17.101Z",
+  "generatedAt": "2026-12-22T22:20:31.845Z",
   "mode": "unattended-high-confidence",
   "summary": {
-    "queuedBefore": 11,
-    "evaluated": 11,
-    "published": 1,
+    "queuedBefore": 12,
+    "evaluated": 12,
+    "published": 2,
     "reclassified": 0,
-    "classificationRefreshed": 0,
+    "classificationRefreshed": 1,
     "quarantined": 10,
     "deferred": 0,
     "remaining": 10
   },
   "items": [
+    {
+      "id": "candidate-1a660a576218a1aa",
+      "title": "《国家医疗保障局关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》",
+      "status": "classification_refreshed",
+      "sourceId": "nhsa",
+      "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_104_23718.html",
+      "previousTopic": "nhsa_price",
+      "previousSecondary": "药品耗材招采处",
+      "topic": "nhsa_price",
+      "secondary": "药品耗材招采处",
+      "rule": "药品耗材招采"
+    },
     {
       "id": "candidate-a6a2079ac9de89f4",
       "title": "《国家疾控局综合司关于组织开展2026年世界狂犬病日宣传活动的通知》",
@@ -131,14 +143,24 @@
       ]
     },
     {
-      "id": "candidate-1a660a576218a1aa",
-      "title": "《国家医疗保障局关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》",
+      "id": "candidate-4259f953e6bde34c",
+      "title": "《国家疾控局综合司关于征集2027年度疾病预防控制标准立项建议的通知》",
       "status": "published",
-      "sourceId": "nhsa",
-      "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_104_23718.html",
-      "topic": "nhsa_price",
-      "secondary": "药品耗材招采处",
-      "verifiedAt": "2026-12-21T23:46:22.805Z"
+      "sourceId": "ndcpa",
+      "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
+      "topic": "cdc_planning",
+      "secondary": "司局统筹",
+      "verifiedAt": "2026-12-22T22:20:35.071Z"
+    },
+    {
+      "id": "candidate-70d433d9cc09e239",
+      "title": "《关于印发《防止疟疾输入再传播管理办法（2026年版）》的通知》",
+      "status": "published",
+      "sourceId": "ndcpa",
+      "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
+      "topic": "cdc_monitoring",
+      "secondary": "信息平台处",
+      "verifiedAt": "2026-12-22T22:20:35.516Z"
     }
   ]
 }

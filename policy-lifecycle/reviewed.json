@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "reviewed",
-  "updatedAt": "2026-12-21T23:46:17.101Z",
+  "updatedAt": "2026-12-22T22:20:31.845Z",
   "items": [
     {
       "policy": {
@@ -17787,6 +17787,132 @@
           "summarySource": "official-download",
           "contentUrl": "https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=32779c40910e43e295f7dfea10686f9a.xlsx",
           "verifiedAt": "2026-12-21T23:46:22.805Z"
+        },
+        "classification": {
+          "rule": "药品耗材招采",
+          "topic": "nhsa_price",
+          "secondary": "药品耗材招采处",
+          "evaluatedAt": "2026-12-22T22:20:31.845Z"
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-12-22",
+        "topic": "cdc_planning",
+        "secondary": "司局统筹",
+        "title": "《国家疾控局综合司关于征集2027年度疾病预防控制标准立项建议的通知》",
+        "agency": "国家疾病预防控制局",
+        "level": "通知",
+        "summary": "国疾控综法规函〔2026〕299号 各有关单位： 为落实全国卫生与健康大会精神，不断深化疾病预防控制标准工作，根据《中华人民共和国标准化法》《疾病预防控制标准管理办法》，现公开征集2027年度疾病预防控制标准立项建议。",
+        "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
+        "keywords": "官方来源：国家疾病预防控制局 ",
+        "documentNo": "国疾控综法规函〔2026〕299号",
+        "reviewStatus": "已自动核验",
+        "id": "candidate-4259f953e6bde34c",
+        "assignment": "规则归口",
+        "agencies": [
+          "国家疾病预防控制局"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "待核验",
+          "effectiveDate": null,
+          "expiryDate": null,
+          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+          "verification": "pending"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-22T22:20:31.845Z",
+          "status": "machine_extracted"
+        }
+      },
+      "collection": {
+        "batchId": "policy-scan-2026-12-22",
+        "sourceId": "ndcpa",
+        "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
+        "collectedAt": "2026-12-22T22:19:58.213Z"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "GitHub Actions 自动发布器",
+        "reviewedAt": "2026-12-22T22:20:31.845Z",
+        "basis": "自动发布门禁：国家疾病预防控制局正式政策栏目；标题、发布日期、文号和发文机关与官方页面一致；归口命中“官方来源：规划财务与法规司”规则；摘要来自官方正文。",
+        "method": "automatic",
+        "confidence": "high",
+        "evidence": {
+          "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
+          "resolvedUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
+          "pageTitle": "国家疾控局综合司关于征集2027年度疾病预防控制标准立项建议的通知",
+          "publishDate": "2026-12-22",
+          "documentNo": "国疾控综法规函〔2026〕299号",
+          "sourceDepartment": "规划财务与法规司",
+          "summarySource": "official-page",
+          "contentUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
+          "verifiedAt": "2026-12-22T22:20:35.071Z"
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-12-22",
+        "topic": "cdc_monitoring",
+        "secondary": "信息平台处",
+        "title": "《关于印发《防止疟疾输入再传播管理办法（2026年版）》的通知》",
+        "agency": "国家疾病预防控制局",
+        "level": "通知",
+        "summary": "国疾控卫免发〔2026〕32号 各省、自治区、直辖市及新疆生产建设兵团疾控局、外办、教育厅（教委、教育局）、工业和信息化主管部门、公安厅（局）、司法厅（局）、商务主管部门、交通运输厅（局）、文化和旅游厅（局）、卫生健康委、医疗保障局、中医药管理局、药品监督管理局，海关总署广东分署、各直属海关，各出入境边防检查总站、国家移民局出入境管理总队、新疆生产建设兵团公安局出入境管理总队： 为贯彻落实党中央、国务院决策部署，科学精准开展防止疟疾输入再传播工作，持续巩固消除疟疾成果，国家疾控局联合外交部、教育部、工业和信息化部",
+        "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
+        "keywords": "官方来源：国家疾病预防控制局 ",
+        "documentNo": "国疾控卫免发〔2026〕32号",
+        "reviewStatus": "已自动核验",
+        "id": "candidate-70d433d9cc09e239",
+        "assignment": "规则归口",
+        "agencies": [
+          "国家疾病预防控制局"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "待核验",
+          "effectiveDate": null,
+          "expiryDate": null,
+          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+          "verification": "pending"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-22T22:20:31.845Z",
+          "status": "machine_extracted"
+        }
+      },
+      "collection": {
+        "batchId": "policy-scan-2026-12-22",
+        "sourceId": "ndcpa",
+        "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
+        "collectedAt": "2026-12-22T22:19:58.213Z"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "GitHub Actions 自动发布器",
+        "reviewedAt": "2026-12-22T22:20:31.845Z",
+        "basis": "自动发布门禁：国家疾病预防控制局正式政策栏目；标题、发布日期、文号和发文机关与官方页面一致；归口命中“疾控信息平台”规则；摘要来自官方正文。",
+        "method": "automatic",
+        "confidence": "high",
+        "evidence": {
+          "sourceUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
+          "resolvedUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
+          "pageTitle": "关于印发《防止疟疾输入再传播管理办法（2026年版）》的通知",
+          "publishDate": "2026-12-22",
+          "documentNo": "国疾控卫免发〔2026〕32号",
+          "sourceDepartment": "卫生与免疫规划司",
+          "summarySource": "official-page",
+          "contentUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
+          "verifiedAt": "2026-12-22T22:20:35.516Z"
         }
       }
     }
