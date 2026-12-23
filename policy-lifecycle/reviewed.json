@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "reviewed",
-  "updatedAt": "2026-12-22T22:20:31.845Z",
+  "updatedAt": "2026-12-23T22:06:28.866Z",
   "items": [
     {
       "policy": {
@@ -17853,6 +17853,12 @@
           "summarySource": "official-page",
           "contentUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
           "verifiedAt": "2026-12-22T22:20:35.071Z"
+        },
+        "classification": {
+          "rule": "官方来源：规划财务与法规司",
+          "topic": "cdc_planning",
+          "secondary": "司局统筹",
+          "evaluatedAt": "2026-12-23T22:06:28.866Z"
         }
       }
     },
@@ -17913,6 +17919,72 @@
           "summarySource": "official-page",
           "contentUrl": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
           "verifiedAt": "2026-12-22T22:20:35.516Z"
+        },
+        "classification": {
+          "rule": "疾控信息平台",
+          "topic": "cdc_monitoring",
+          "secondary": "信息平台处",
+          "evaluatedAt": "2026-12-23T22:06:28.866Z"
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-12-23",
+        "topic": "nhsa_price",
+        "secondary": "药品耗材招采处",
+        "title": "《国家医疗保障局办公室关于印发《创新药等新上市药品首发价格挂网操作指引（试行）》的通知》",
+        "agency": "国家医疗保障局",
+        "level": "通知",
+        "summary": "根据申报药品的使用方式、市场潜在需求、同类药品市场表现等自行预估。 242（无条件提交）原料药成本说明。申报企业自产原料药的，应提供原料药生产成本的具体构成、测算方法，以及相似结构化合物的行业询价结果。",
+        "url": "https://www.nhsa.gov.cn/art/2026/12/23/art_104_23732.html",
+        "keywords": "官方来源：国家医疗保障局 ",
+        "documentNo": "医保办函〔2026〕88号",
+        "reviewStatus": "已自动核验",
+        "id": "candidate-a7756968494c5f9c",
+        "assignment": "规则归口",
+        "agencies": [
+          "国家医疗保障局"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "待核验",
+          "effectiveDate": null,
+          "expiryDate": null,
+          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+          "verification": "pending"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-23T22:06:28.866Z",
+          "status": "machine_extracted"
+        }
+      },
+      "collection": {
+        "batchId": "policy-scan-2026-12-23",
+        "sourceId": "nhsa",
+        "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/23/art_104_23732.html",
+        "collectedAt": "2026-12-23T22:05:45.828Z"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "GitHub Actions 自动发布器",
+        "reviewedAt": "2026-12-23T22:06:28.866Z",
+        "basis": "自动发布门禁：国家医疗保障局正式政策栏目；标题、发布日期、文号和发文机关与官方页面一致；归口命中“药品耗材招采”规则；摘要来自官方正文。",
+        "method": "automatic",
+        "confidence": "high",
+        "evidence": {
+          "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/23/art_104_23732.html",
+          "resolvedUrl": "https://www.nhsa.gov.cn/art/2026/12/23/art_104_23732.html",
+          "pageTitle": "国家医疗保障局办公室关于印发《创新药等新上市药品首发价格挂网操作指引（试行）》的通知",
+          "publishDate": "2026-12-23",
+          "documentNo": "医保办函〔2026〕88号",
+          "sourceDepartment": "",
+          "summarySource": "official-download",
+          "contentUrl": "https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=3aa31472fbbe461d88b90a4e5a3c5457.txt",
+          "verifiedAt": "2026-12-23T22:06:37.085Z"
         }
       }
     }
