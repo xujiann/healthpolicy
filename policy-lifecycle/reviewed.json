@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "reviewed",
-  "updatedAt": "2026-12-23T22:06:28.866Z",
+  "updatedAt": "2026-12-24T22:09:53.440Z",
   "items": [
     {
       "policy": {
@@ -17985,6 +17985,72 @@
           "summarySource": "official-download",
           "contentUrl": "https://www.nhsa.gov.cn/module/download/downfile.jsp?classid=0&filename=3aa31472fbbe461d88b90a4e5a3c5457.txt",
           "verifiedAt": "2026-12-23T22:06:37.085Z"
+        },
+        "classification": {
+          "rule": "药品耗材招采",
+          "topic": "nhsa_price",
+          "secondary": "药品耗材招采处",
+          "evaluatedAt": "2026-12-24T22:09:53.440Z"
+        }
+      }
+    },
+    {
+      "policy": {
+        "year": 2026,
+        "date": "2026-12-24",
+        "topic": "nhsa_fund",
+        "secondary": "飞行检查处",
+        "title": "《关于印发基层卫生健康发展“十五五”规划的通知》",
+        "agency": "国家医疗保障局",
+        "level": "通知",
+        "summary": "各省、自治区、直辖市及新疆生产建设兵团卫生健康委、发展改革委、财政厅（局）、人力资源社会保障厅（局）、医保局、中医药局、疾控局： 现将《基层卫生健康发展“十五五”规划》印发给你们，请认真组织实施。",
+        "url": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
+        "keywords": "基金监管 国家医保局 医保基金监管 飞行检查 政策 site:www.gov.cn/zhengce",
+        "documentNo": "国卫基层发〔2026〕30号",
+        "reviewStatus": "已自动核验",
+        "id": "candidate-e360665a8f37a525",
+        "assignment": "规则归口",
+        "agencies": [
+          "国家医疗保障局"
+        ],
+        "documentType": "正式政策",
+        "validity": {
+          "status": "待核验",
+          "effectiveDate": null,
+          "expiryDate": null,
+          "basis": "官方原文未在现有摘要中提供可自动确认的施行或废止日期。",
+          "verification": "pending"
+        },
+        "relations": [],
+        "structure": {
+          "schemaVersion": 2,
+          "enrichedAt": "2026-12-24T22:09:53.440Z",
+          "status": "machine_extracted"
+        }
+      },
+      "collection": {
+        "batchId": "policy-scan-2026-12-24",
+        "sourceId": "nhsa",
+        "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
+        "collectedAt": "2026-12-24T22:08:21.972Z"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "GitHub Actions 自动发布器",
+        "reviewedAt": "2026-12-24T22:09:53.440Z",
+        "basis": "自动发布门禁：国家医疗保障局正式政策栏目；标题、发布日期、文号和发文机关与官方页面一致；归口命中“飞行检查”规则；摘要来自官方正文。",
+        "method": "automatic",
+        "confidence": "high",
+        "evidence": {
+          "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
+          "resolvedUrl": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
+          "pageTitle": "关于印发基层卫生健康发展“十五五”规划的通知",
+          "publishDate": "2026-12-24",
+          "documentNo": "国卫基层发〔2026〕30号",
+          "sourceDepartment": "",
+          "summarySource": "official-page",
+          "contentUrl": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
+          "verifiedAt": "2026-12-24T22:09:57.209Z"
         }
       }
     }

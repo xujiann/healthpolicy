@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:06:37.133Z",
+  "generatedAt": "2026-12-24T22:09:57.260Z",
   "checkedThisRun": 40,
-  "nextCursor": 171,
+  "nextCursor": 211,
   "overallStatus": "degraded",
   "summary": {
-    "total": 376,
+    "total": 377,
     "checked": 372,
     "decisive": 372,
     "reachable": 369,
@@ -13,11 +13,26 @@
     "blocked": 3,
     "unavailable": 3,
     "inconclusive": 0,
-    "unchecked": 4,
-    "coverageRate": 98.9,
+    "unchecked": 5,
+    "coverageRate": 98.7,
     "availabilityRate": 99.2
   },
   "items": [
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
+      "recordIds": [
+        "candidate-e360665a8f37a525"
+      ],
+      "titles": [
+        "《关于印发基层卫生健康发展“十五五”规划的通知》"
+      ],
+      "latestDate": "2026-12-24",
+      "status": "not_checked",
+      "httpStatus": null,
+      "checkedAt": null,
+      "responseMs": null,
+      "error": ""
+    },
     {
       "url": "https://www.nhsa.gov.cn/art/2026/12/23/art_104_23732.html",
       "recordIds": [
@@ -2585,8 +2600,8 @@
       "latestDate": "2023-09",
       "status": "unavailable",
       "httpStatus": 404,
-      "checkedAt": "2026-12-23T22:06:37.133Z",
-      "responseMs": 548,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 586,
       "error": ""
     },
     {
@@ -2600,8 +2615,8 @@
       "latestDate": "2023-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 426,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 493,
       "error": ""
     },
     {
@@ -2615,8 +2630,8 @@
       "latestDate": "2023-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 489,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 512,
       "error": ""
     },
     {
@@ -2630,8 +2645,8 @@
       "latestDate": "2023-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 403,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 530,
       "error": ""
     },
     {
@@ -2645,8 +2660,8 @@
       "latestDate": "2023-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 458,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 232,
       "error": ""
     },
     {
@@ -2660,8 +2675,8 @@
       "latestDate": "2023-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 434,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 537,
       "error": ""
     },
     {
@@ -2677,8 +2692,8 @@
       "latestDate": "2023-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 439,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 507,
       "error": ""
     },
     {
@@ -2692,8 +2707,8 @@
       "latestDate": "2023-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 441,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 470,
       "error": ""
     },
     {
@@ -2707,8 +2722,8 @@
       "latestDate": "2023-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 431,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 707,
       "error": ""
     },
     {
@@ -2722,8 +2737,8 @@
       "latestDate": "2023-07",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 444,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 503,
       "error": ""
     },
     {
@@ -2737,8 +2752,8 @@
       "latestDate": "2023-07",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 423,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 488,
       "error": ""
     },
     {
@@ -2752,8 +2767,8 @@
       "latestDate": "2023-07",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 387,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 504,
       "error": ""
     },
     {
@@ -2767,8 +2782,8 @@
       "latestDate": "2023-05",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 439,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 467,
       "error": ""
     },
     {
@@ -2782,8 +2797,8 @@
       "latestDate": "2023-03",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 1155,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 1901,
       "error": ""
     },
     {
@@ -2797,8 +2812,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 134,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 506,
       "error": ""
     },
     {
@@ -2812,8 +2827,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 448,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 558,
       "error": ""
     },
     {
@@ -2827,8 +2842,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 567,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 503,
       "error": ""
     },
     {
@@ -2842,8 +2857,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 452,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 478,
       "error": ""
     },
     {
@@ -2857,8 +2872,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 447,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 486,
       "error": ""
     },
     {
@@ -2872,8 +2887,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T08:08:39.238Z",
-      "responseMs": 530,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 495,
       "error": ""
     },
     {
@@ -2887,8 +2902,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 778,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 498,
       "error": ""
     },
     {
@@ -2902,8 +2917,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 770,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 533,
       "error": ""
     },
     {
@@ -2917,8 +2932,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 696,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 494,
       "error": ""
     },
     {
@@ -2932,8 +2947,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 748,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 524,
       "error": ""
     },
     {
@@ -2947,8 +2962,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 699,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 485,
       "error": ""
     },
     {
@@ -2962,8 +2977,8 @@
       "latestDate": "2022-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 700,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 501,
       "error": ""
     },
     {
@@ -2977,8 +2992,8 @@
       "latestDate": "2022-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 1324,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 914,
       "error": ""
     },
     {
@@ -2992,8 +3007,8 @@
       "latestDate": "2022-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 725,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 742,
       "error": ""
     },
     {
@@ -3007,8 +3022,8 @@
       "latestDate": "2022-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 541,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 737,
       "error": ""
     },
     {
@@ -3022,8 +3037,8 @@
       "latestDate": "2022-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 513,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 700,
       "error": ""
     },
     {
@@ -3037,8 +3052,8 @@
       "latestDate": "2022-10",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 588,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 540,
       "error": ""
     },
     {
@@ -3052,8 +3067,8 @@
       "latestDate": "2022-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 567,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 530,
       "error": ""
     },
     {
@@ -3067,8 +3082,8 @@
       "latestDate": "2022-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 532,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 534,
       "error": ""
     },
     {
@@ -3082,8 +3097,8 @@
       "latestDate": "2022-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 575,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 531,
       "error": ""
     },
     {
@@ -3097,8 +3112,8 @@
       "latestDate": "2022-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 564,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 508,
       "error": ""
     },
     {
@@ -3112,8 +3127,8 @@
       "latestDate": "2022-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 519,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 509,
       "error": ""
     },
     {
@@ -3127,8 +3142,8 @@
       "latestDate": "2022-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 570,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 511,
       "error": ""
     },
     {
@@ -3142,8 +3157,8 @@
       "latestDate": "2022-08",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 616,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 513,
       "error": ""
     },
     {
@@ -3157,8 +3172,8 @@
       "latestDate": "2022-07",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 515,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 503,
       "error": ""
     },
     {
@@ -3172,8 +3187,8 @@
       "latestDate": "2022-07",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-16T23:31:49.582Z",
-      "responseMs": 587,
+      "checkedAt": "2026-12-24T22:09:57.260Z",
+      "responseMs": 504,
       "error": ""
     },
     {
