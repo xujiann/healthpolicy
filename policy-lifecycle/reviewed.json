@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "layer": "reviewed",
-  "updatedAt": "2026-12-24T22:09:53.440Z",
+  "updatedAt": "2026-12-25T22:07:16.885Z",
   "items": [
     {
       "policy": {
@@ -18051,6 +18051,12 @@
           "summarySource": "official-page",
           "contentUrl": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
           "verifiedAt": "2026-12-24T22:09:57.209Z"
+        },
+        "classification": {
+          "rule": "飞行检查",
+          "topic": "nhsa_fund",
+          "secondary": "飞行检查处",
+          "evaluatedAt": "2026-12-25T22:07:16.885Z"
         }
       }
     }
