@@ -1,30 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T22:07:16.885Z",
+  "generatedAt": "2026-12-26T21:02:39.537Z",
   "mode": "unattended-high-confidence",
   "summary": {
     "queuedBefore": 10,
     "evaluated": 10,
     "published": 0,
     "reclassified": 0,
-    "classificationRefreshed": 1,
+    "classificationRefreshed": 0,
     "quarantined": 10,
     "deferred": 0,
     "remaining": 10
   },
   "items": [
-    {
-      "id": "candidate-e360665a8f37a525",
-      "title": "《关于印发基层卫生健康发展“十五五”规划的通知》",
-      "status": "classification_refreshed",
-      "sourceId": "nhsa",
-      "sourceUrl": "https://www.nhsa.gov.cn/art/2026/12/24/art_104_23741.html",
-      "previousTopic": "nhsa_fund",
-      "previousSecondary": "飞行检查处",
-      "topic": "nhsa_fund",
-      "secondary": "飞行检查处",
-      "rule": "飞行检查"
-    },
     {
       "id": "candidate-a6a2079ac9de89f4",
       "title": "《国家疾控局综合司关于组织开展2026年世界狂犬病日宣传活动的通知》",
