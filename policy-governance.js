@@ -1,6 +1,6 @@
 // 由 tools/build-policy-artifacts.mjs 生成，请勿直接编辑。
 const policyGovernance = {
-  "generatedAt": "2026-12-27T21:33:41.230Z",
+  "generatedAt": "2026-12-29T01:14:40.028Z",
   "dataThrough": "2026-12-24",
   "lastReviewedAt": "2026-12-24T22:09:53.440Z",
   "counts": {
@@ -30,13 +30,13 @@ const policyGovernance = {
   },
   "p3": {
     "collection": {
-      "generatedAt": "2026-12-27T21:33:03.169Z",
+      "generatedAt": "2026-12-29T01:13:01.934Z",
       "status": "no_new_policy",
-      "attempted": 44,
-      "succeeded": 6,
-      "failed": 38,
+      "attempted": 46,
+      "succeeded": 3,
+      "failed": 43,
       "candidatesAdded": 0,
-      "successRate": 13.6
+      "successRate": 6.5
     },
     "review": {
       "backlog": 10,
@@ -47,7 +47,7 @@ const policyGovernance = {
       "approvalRate": 100
     },
     "autoPublication": {
-      "generatedAt": "2026-12-27T21:33:38.142Z",
+      "generatedAt": "2026-12-29T01:14:23.344Z",
       "mode": "unattended-high-confidence",
       "queuedBefore": 10,
       "evaluated": 10,
@@ -59,7 +59,7 @@ const policyGovernance = {
       "remaining": 10
     },
     "linkHealth": {
-      "generatedAt": "2026-12-27T21:33:41.230Z",
+      "generatedAt": "2026-12-29T01:14:40.028Z",
       "overallStatus": "degraded",
       "total": 377,
       "checked": 372,
@@ -76,22 +76,22 @@ const policyGovernance = {
   },
   "sourceHealth": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-27T21:33:03.169Z",
-    "overallStatus": "healthy",
+    "generatedAt": "2026-12-29T01:13:01.934Z",
+    "overallStatus": "degraded",
     "sources": [
       {
         "id": "nhsa",
         "name": "国家医疗保障局",
         "homepage": "https://www.nhsa.gov.cn/",
         "policyList": "https://www.nhsa.gov.cn/col/col104/index.html",
-        "status": "healthy",
-        "checkedAt": "2026-12-27T21:33:03.169Z",
+        "status": "unavailable",
+        "checkedAt": "2026-12-29T01:13:01.934Z",
         "requests": {
           "attempted": 1,
-          "succeeded": 1,
-          "failed": 0
+          "succeeded": 0,
+          "failed": 1
         },
-        "documentsDiscovered": 8,
+        "documentsDiscovered": 0,
         "newCandidates": 0,
         "latestKnownPolicyDate": "2026-12-24",
         "reviewedDocuments": 20
@@ -102,7 +102,7 @@ const policyGovernance = {
         "homepage": "https://www.ndcpa.gov.cn/",
         "policyList": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/list.html",
         "status": "healthy",
-        "checkedAt": "2026-12-27T21:33:03.169Z",
+        "checkedAt": "2026-12-29T01:13:01.934Z",
         "requests": {
           "attempted": 1,
           "succeeded": 1,
