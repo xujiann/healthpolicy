@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:13:01.934Z",
+  "generatedAt": "2026-12-29T22:48:12.055Z",
   "manualReview": {
     "reviewedAt": "2026-08-25",
     "status": "completed",
@@ -348,7 +348,7 @@
         },
         {
           "url": "https://www.nhsa.gov.cn/col/col104/index.html",
-          "error": "fetch: This operation was aborted; curl: Command failed: curl --fail --location --silent --show-error --max-time 8 --user-agent Mozilla/5.0 policy-updater --write-out \n__POLICY_EFFECTIVE_URL__%{url_effective} https://www.nhsa.gov.cn/col/col104/index.html\ncurl: (28) Connection timed out after 8001 milliseconds\n"
+          "error": "fetch: This operation was aborted; curl: Command failed: curl --fail --location --silent --show-error --max-time 8 --user-agent Mozilla/5.0 policy-updater --write-out \n__POLICY_EFFECTIVE_URL__%{url_effective} https://www.nhsa.gov.cn/col/col104/index.html\ncurl: (28) Connection timed out after 8000 milliseconds\n"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
@@ -418,7 +418,7 @@
         },
         {
           "url": "https://www.nhsa.gov.cn/col/col104/index.html",
-          "error": "fetch: This operation was aborted; curl: Command failed: curl --fail --location --silent --show-error --max-time 8 --user-agent Mozilla/5.0 policy-updater --write-out \n__POLICY_EFFECTIVE_URL__%{url_effective} https://www.nhsa.gov.cn/col/col104/index.html\ncurl: (28) Connection timed out after 8000 milliseconds\n"
+          "error": "fetch: This operation was aborted; curl: Command failed: curl --fail --location --silent --show-error --max-time 8 --user-agent Mozilla/5.0 policy-updater --write-out \n__POLICY_EFFECTIVE_URL__%{url_effective} https://www.nhsa.gov.cn/col/col104/index.html\ncurl: (28) Connection timed out after 8002 milliseconds\n"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
@@ -614,7 +614,7 @@
         },
         {
           "url": "https://www.nhc.gov.cn/sps/s7891/new_list.shtml",
-          "error": "412 Precondition Failed"
+          "error": "fetch failed"
         },
         {
           "url": "https://www.gov.cn/zhengce/zhengceku/",
