@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:49:31.298Z",
+  "generatedAt": "2026-12-30T22:54:36.046Z",
   "checkedThisRun": 40,
-  "nextCursor": 34,
+  "nextCursor": 74,
   "overallStatus": "degraded",
   "summary": {
     "total": 377,
     "checked": 377,
-    "decisive": 376,
-    "reachable": 373,
-    "healthy": 370,
+    "decisive": 372,
+    "reachable": 369,
+    "healthy": 366,
     "blocked": 3,
     "unavailable": 3,
-    "inconclusive": 1,
+    "inconclusive": 5,
     "unchecked": 0,
     "coverageRate": 100,
     "availabilityRate": 99.2
@@ -539,8 +539,8 @@
       "latestDate": "2026-06",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 581,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 361,
       "error": ""
     },
     {
@@ -554,8 +554,8 @@
       "latestDate": "2026-05-27",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 5589,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 4860,
       "error": ""
     },
     {
@@ -569,8 +569,8 @@
       "latestDate": "2026-05-19",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 5581,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 4422,
       "error": ""
     },
     {
@@ -584,8 +584,8 @@
       "latestDate": "2026-05-15",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 5610,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 4617,
       "error": ""
     },
     {
@@ -599,8 +599,8 @@
       "latestDate": "2026-05-15",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 5608,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 4840,
       "error": ""
     },
     {
@@ -612,11 +612,11 @@
         "《国家疾控局关于印发〈传染病疫情信息公布管理办法〉的通知》"
       ],
       "latestDate": "2026-05-14",
-      "status": "healthy",
+      "status": "inconclusive",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 650,
-      "error": ""
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 406,
+      "error": "ETIMEDOUT"
     },
     {
       "url": "https://www.nhsa.gov.cn/art/2026/5/13/art_104_20494.html",
@@ -629,8 +629,8 @@
       "latestDate": "2026-05-13",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 5202,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 4467,
       "error": ""
     },
     {
@@ -644,8 +644,8 @@
       "latestDate": "2026-05-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 5167,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 4860,
       "error": ""
     },
     {
@@ -659,8 +659,8 @@
       "latestDate": "2026-05",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 251,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 402,
       "error": ""
     },
     {
@@ -674,8 +674,8 @@
       "latestDate": "2026-05",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 227,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 318,
       "error": ""
     },
     {
@@ -687,11 +687,11 @@
         "《关于印发〈伤害预防控制行动计划（2026—2030年）〉的通知》"
       ],
       "latestDate": "2026-04-21",
-      "status": "healthy",
+      "status": "inconclusive",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 651,
-      "error": ""
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 253,
+      "error": "ETIMEDOUT"
     },
     {
       "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7064456.htm",
@@ -704,8 +704,8 @@
       "latestDate": "2026-04",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 596,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 426,
       "error": ""
     },
     {
@@ -719,8 +719,8 @@
       "latestDate": "2026-04",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 231,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 582,
       "error": ""
     },
     {
@@ -734,8 +734,8 @@
       "latestDate": "2026-03",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 230,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 358,
       "error": ""
     },
     {
@@ -749,8 +749,8 @@
       "latestDate": "2026-03",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 227,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 305,
       "error": ""
     },
     {
@@ -764,8 +764,8 @@
       "latestDate": "2026-03",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 209,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 290,
       "error": ""
     },
     {
@@ -777,11 +777,11 @@
         "《关于印发〈全国地方病控制和消除实施方案（2026—2030年）〉的通知》"
       ],
       "latestDate": "2026-02-27",
-      "status": "healthy",
+      "status": "inconclusive",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 717,
-      "error": ""
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 253,
+      "error": "ETIMEDOUT"
     },
     {
       "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2027291161137680384.html",
@@ -792,11 +792,11 @@
         "《关于印发〈全国碘缺乏病科学精准防控行动方案（2026—2030年）〉的通知》"
       ],
       "latestDate": "2026-02-27",
-      "status": "healthy",
+      "status": "inconclusive",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 658,
-      "error": ""
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 253,
+      "error": "ETIMEDOUT"
     },
     {
       "url": "https://www.gov.cn/zhengce/zhengceku/202602/content_7057174.htm",
@@ -809,8 +809,8 @@
       "latestDate": "2026-02",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 228,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 440,
       "error": ""
     },
     {
@@ -824,8 +824,8 @@
       "latestDate": "2026-02",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 217,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 352,
       "error": ""
     },
     {
@@ -839,8 +839,8 @@
       "latestDate": "2026-02",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-20T20:39:50.753Z",
-      "responseMs": 502,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 412,
       "error": ""
     },
     {
@@ -854,8 +854,8 @@
       "latestDate": "2026-01",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 521,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 362,
       "error": ""
     },
     {
@@ -869,8 +869,8 @@
       "latestDate": "2026-01",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 511,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 340,
       "error": ""
     },
     {
@@ -884,8 +884,8 @@
       "latestDate": "2026-01",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 434,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 280,
       "error": ""
     },
     {
@@ -899,8 +899,8 @@
       "latestDate": "2025-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 516,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 333,
       "error": ""
     },
     {
@@ -914,8 +914,8 @@
       "latestDate": "2025-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 503,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 381,
       "error": ""
     },
     {
@@ -929,8 +929,8 @@
       "latestDate": "2025-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 510,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 406,
       "error": ""
     },
     {
@@ -944,8 +944,8 @@
       "latestDate": "2025-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 480,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 411,
       "error": ""
     },
     {
@@ -959,8 +959,8 @@
       "latestDate": "2025-12",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 2191,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 6423,
       "error": ""
     },
     {
@@ -974,8 +974,8 @@
       "latestDate": "2025-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 510,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 409,
       "error": ""
     },
     {
@@ -989,8 +989,8 @@
       "latestDate": "2025-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 488,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 304,
       "error": ""
     },
     {
@@ -1004,8 +1004,8 @@
       "latestDate": "2025-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 487,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 332,
       "error": ""
     },
     {
@@ -1019,8 +1019,8 @@
       "latestDate": "2025-11",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 500,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 379,
       "error": ""
     },
     {
@@ -1034,8 +1034,8 @@
       "latestDate": "2025-10",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 504,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 421,
       "error": ""
     },
     {
@@ -1049,8 +1049,8 @@
       "latestDate": "2025-10",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 506,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 443,
       "error": ""
     },
     {
@@ -1064,8 +1064,8 @@
       "latestDate": "2025-09",
       "status": "blocked",
       "httpStatus": 403,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 1609,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 1182,
       "error": ""
     },
     {
@@ -1079,8 +1079,8 @@
       "latestDate": "2025-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 486,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 314,
       "error": ""
     },
     {
@@ -1094,8 +1094,8 @@
       "latestDate": "2025-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 534,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 373,
       "error": ""
     },
     {
@@ -1109,8 +1109,8 @@
       "latestDate": "2025-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 488,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 318,
       "error": ""
     },
     {
@@ -1124,8 +1124,8 @@
       "latestDate": "2025-09",
       "status": "healthy",
       "httpStatus": 200,
-      "checkedAt": "2026-12-21T23:46:22.853Z",
-      "responseMs": 539,
+      "checkedAt": "2026-12-30T22:54:36.046Z",
+      "responseMs": 395,
       "error": ""
     },
     {

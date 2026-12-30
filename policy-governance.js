@@ -1,6 +1,6 @@
 // 由 tools/build-policy-artifacts.mjs 生成，请勿直接编辑。
 const policyGovernance = {
-  "generatedAt": "2026-12-29T22:49:31.298Z",
+  "generatedAt": "2026-12-30T22:54:36.046Z",
   "dataThrough": "2026-12-24",
   "lastReviewedAt": "2026-12-24T22:09:53.440Z",
   "counts": {
@@ -30,13 +30,13 @@ const policyGovernance = {
   },
   "p3": {
     "collection": {
-      "generatedAt": "2026-12-29T22:48:12.055Z",
+      "generatedAt": "2026-12-30T22:53:37.421Z",
       "status": "no_new_policy",
-      "attempted": 46,
-      "succeeded": 3,
-      "failed": 43,
+      "attempted": 44,
+      "succeeded": 6,
+      "failed": 38,
       "candidatesAdded": 0,
-      "successRate": 6.5
+      "successRate": 13.6
     },
     "review": {
       "backlog": 10,
@@ -47,7 +47,7 @@ const policyGovernance = {
       "approvalRate": 100
     },
     "autoPublication": {
-      "generatedAt": "2026-12-29T22:49:27.637Z",
+      "generatedAt": "2026-12-30T22:54:18.802Z",
       "mode": "unattended-high-confidence",
       "queuedBefore": 10,
       "evaluated": 10,
@@ -59,16 +59,16 @@ const policyGovernance = {
       "remaining": 10
     },
     "linkHealth": {
-      "generatedAt": "2026-12-29T22:49:31.298Z",
+      "generatedAt": "2026-12-30T22:54:36.046Z",
       "overallStatus": "degraded",
       "total": 377,
       "checked": 377,
-      "decisive": 376,
-      "reachable": 373,
-      "healthy": 370,
+      "decisive": 372,
+      "reachable": 369,
+      "healthy": 366,
       "blocked": 3,
       "unavailable": 3,
-      "inconclusive": 1,
+      "inconclusive": 5,
       "unchecked": 0,
       "coverageRate": 100,
       "availabilityRate": 99.2
@@ -76,22 +76,22 @@ const policyGovernance = {
   },
   "sourceHealth": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-29T22:48:12.055Z",
-    "overallStatus": "degraded",
+    "generatedAt": "2026-12-30T22:53:37.421Z",
+    "overallStatus": "healthy",
     "sources": [
       {
         "id": "nhsa",
         "name": "国家医疗保障局",
         "homepage": "https://www.nhsa.gov.cn/",
         "policyList": "https://www.nhsa.gov.cn/col/col104/index.html",
-        "status": "unavailable",
-        "checkedAt": "2026-12-29T22:48:12.055Z",
+        "status": "healthy",
+        "checkedAt": "2026-12-30T22:53:37.421Z",
         "requests": {
           "attempted": 1,
-          "succeeded": 0,
-          "failed": 1
+          "succeeded": 1,
+          "failed": 0
         },
-        "documentsDiscovered": 0,
+        "documentsDiscovered": 8,
         "newCandidates": 0,
         "latestKnownPolicyDate": "2026-12-24",
         "reviewedDocuments": 20
@@ -102,7 +102,7 @@ const policyGovernance = {
         "homepage": "https://www.ndcpa.gov.cn/",
         "policyList": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/list.html",
         "status": "healthy",
-        "checkedAt": "2026-12-29T22:48:12.055Z",
+        "checkedAt": "2026-12-30T22:53:37.421Z",
         "requests": {
           "attempted": 1,
           "succeeded": 1,
